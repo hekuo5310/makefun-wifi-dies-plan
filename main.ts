@@ -6,6 +6,7 @@ import { join } from 'node:path';
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'When the Wi-Fi dies, I restart the router, then myself, then go outside and discover the neighbours have names and the sky has a screensaver.';
+// Gate cap for this bounty is 240 characters.
 const cap = 240;
 if ([...entry].length > cap) throw new Error(`entry over ${cap} characters`);
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
