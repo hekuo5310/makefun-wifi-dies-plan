@@ -8,6 +8,10 @@ const entry =
   'When the Wi-Fi dies, I restart the router, then myself, then go ' +
   'outside and discover the neighbours have names and the sky has a screensaver.';
 
+// Draft notes: restarting the router, then myself, puts the human
+// in the same troubleshooting sequence as the hardware. Going
+// outside is the real backup plan, and the sky-as-screensaver image
+// ends the sentence on discovery instead of frustration.
 // Gate cap for this bounty: 240 characters.
 const cap = 240;
 if ([...entry].length > cap) {
